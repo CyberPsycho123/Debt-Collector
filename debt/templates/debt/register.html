@@ -1,0 +1,53 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="{% static 'debt/css/log.css' %}" rel="stylesheet" >
+</head>
+<body>
+    <nav>
+        <div class="buttons">
+            <button id="si" onclick="window.location.href='/login/'">LogIn</button>
+            <button id="si" onclick="window.location.href='/sign/'">SignUp</button>
+        </div>
+        
+
+    </nav>
+    <div class="body">
+        <form action="/sign/" method="post">
+        {% csrf_token %}
+        <h1>Create ID</h1>
+        <br>
+        <label>Username</label>
+        <br>
+        <input name="username" type="text" name="Username" placeholder="Enter a username">
+        <br>
+        <br>
+        <label>Email</label>
+        <br>
+        <input name="gmail" type="email" placeholder="Enter your email ID">
+        <br>
+        <br>
+        <label>Password</label>
+        <br>
+        <input name="pass1" type="text" placeholder="Create a password">
+        <br>
+        <br>
+        <label>Password2</label>
+        <br>
+        <input name="pass2" type="text" placeholder="confirm the password">
+        <br>
+        <br>
+        <br>
+        <div class="sub">
+            <button id="sign" type="submit">Register</button>
+        </div>
+        
+        </form>
+    </div>    
+
+</body>
+</html>

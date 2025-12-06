@@ -1,0 +1,56 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="{% static 'debt/css/log.css' %}" rel="stylesheet" >
+</head>
+<body style="background-color: cyan;">
+    <nav>
+        {% if user.is_authenticated %}
+        <select id="tit">
+          <option>Welcome {{request.user}}</option>
+          <option>Logout</option>
+        </select>
+        {% else %}
+        <div class="buttons">
+            <button id="si" onclick="window.location.href='/login/'">LogIn</button>
+            <button id="si" onclick="window.location.href='/sign/'">SignUp</button>
+        </div>
+        {% endif %}
+    </nav>
+    {% if user.is_authenticated %}
+    <br>
+    <br>
+    <h1 style="color: black;">You are logged successfully</h1>
+    {% else %}
+    <div class="body">
+        <form action="/login/" method="post">
+        {% csrf_token %}
+        <h1>Login</h1>
+        <br>
+        <label>Username</label>
+        <br>
+        <input type="text" name="loganame" placeholder="Enter your username">
+        <br>
+        <br>
+        <label>Password</label>
+        <br>
+        <input type="text" name="logapass" placeholder="Enter your password">
+        <br>
+        <br>
+        <br>
+        <div class="sub">
+            <button id="sign" type="submit">login</button>
+        </div>
+        
+        </form>
+    </div>
+
+    {% endif %}
+    <script src="{% static 'debt/js/logout.js' %}"></script>
+
+</body>
+</html>

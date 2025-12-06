@@ -1,0 +1,122 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.body{
+    display: flex;
+    background-color: cyan;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+form{
+    border: 2px solid cyan;
+    background-color: black;
+    color: #fff;
+    border-radius: 2px;
+    padding: 4vmin;
+    width: 50vmin;
+    border-radius: 2vmin;
+}
+input{
+    width: 100%;
+    height: 4vmin;
+    border-radius: 2vmin;
+    border: 1px solid gray;
+    outline: none;
+    padding: 1vmin;
+}
+h1{
+    text-align: center;
+    font-family: sans-serif;
+}
+.sub{
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+#sign{
+    width: 60%;
+    padding: 1.5vmin;
+    border-radius: 2vmin;
+    border: none;
+    font-size: 2.5vmin;
+    font-family: sans-serif;
+    font-weight: bold;
+    color: black;
+    background-color: cyan;
+    cursor: pointer;
+    transition-duration: 1s;
+}
+button:hover{
+    background-color: red;
+    
+}
+button:active{
+    background-color: brown;
+}
+nav{
+    background-color: black;
+    display: flex;
+    padding: 2vmin;
+    list-style-type: none;
+        
+}
+nav li{
+    color: white;
+    margin: 1vmin;
+    font-size: 2.2vmin;
+    font-family: sans-serif;
+    margin-left: 20vmin;
+}
+nav li a{
+    color: white;
+    font-family: sans-serif;
+    text-decoration: none;
+}
+#si{
+    background-color: cyan;
+    padding: 1vmin;
+    border: none;
+    font-family: sans-serif;
+    font-size: 2.2vmin;
+    color: black;
+    border-radius: 1vmin;
+    cursor: pointer;
+    font-weight: bold;
+    margin-right: 1vmin;
+}
+
+#searchbar{
+    position: absolute;
+    right: 35vmin;
+}
+#searchbar input{
+    height: 2.5vmin;
+    border-radius: 1vmin;
+    border: none;
+    width: 50vmin;
+    padding: 1vmin;
+    outline: none;
+}
+#searchbar button{
+    background-color: rgb(0, 209, 0);
+    padding: 1vmin;
+    cursor: pointer;
+    border-radius: 1vmin;
+    border: none;
+    color: #fff;
+    font-family: sans-serif;
+    font-weight: bold;
+    font-size: 15px;
+}
+#tit{
+  color: #fff;
+  background-color: black;
+  font-size: 3.8vmin;
+  font-family: sans-serif;
+  font-weight: bold;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}

@@ -1,0 +1,64 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Debt Tracker</title>
+    <link href="{% static 'debt/css/insider.css' %}" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <ul>
+            <h1 id="username">{{debt.name}}</h1>
+        </ul>
+    </nav>
+    <div class="container">
+        <p id="trace" style="background-color: cyan; position: absolute; visibility: hidden;">{{debt.amount}}</p>
+        <div class="box">
+            <h1>ADD PAYMENT</h1>
+            <label for="full">Full Payment</label>
+            <input id="full" value="off" type="radio" name="option">
+            <br>
+            <br>
+            <label for="partial">Partial Payment</label>
+            <input id="partial" type="radio" name="option">
+            <br>
+            <br>
+            <input id="amoentry" value="{{debt.amount}}"  placeholder="Enter the amount" type="number">
+            <button id="cancel">Cancel</button>
+            <button id="accept">Accept</button>
+        </div>
+        <div class="content">
+            <br>
+            <button id="addpay">ADD PAYMENT</button>
+            <br>
+            <p id="id" style="color: cyan; position: absolute;">{{debt.id}}</p>
+            <br>
+            <p>Remaining amount</p>
+            <p>{{debt.currency}}<span id="rem">{{debt.amount}}</span>.00</p>
+            <br>
+            <p>Intial amount</p>
+            <p>{{debt.currency}}{{debt.intial_amount}}.00</p>
+            <br>
+            <p>{{debt.owes}}</p>
+            <br>
+            <p>Reason</p>
+            <p id="desc">{{debt.reason}}</p>
+            <br>
+            <p>{{debt.date}}</p>
+            <br>
+            <p>Amount payed</p>
+            <p>{{debt.currency}}<span id="payed">{{debt.remaining_amount}}</span>.00</p>
+            <br>
+
+        </div>
+        
+    </div>
+    <script src="{% static 'debt/js/insider.js' %}"></script>
+
+    
+    
+    
+</body>
+</html>

@@ -1,0 +1,126 @@
+*{
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+}
+nav{
+    background-color: aqua;
+}
+body{
+    background-color: black;
+}
+nav ul h1{
+    font-size: 4vmin;
+}
+nav ul{
+    display: flex;
+    padding: 2vmin;
+    align-items: center;
+    justify-content: center;
+}
+nav ul li{
+    margin-left: 10vmin;
+    list-style-type: none;
+    text-align: center;    
+}
+
+.container{
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+}
+.content{
+    margin-top: 10vmin;
+    height: fit-content;
+    font-weight: bold;
+    background-color: cyan;
+    width:98vmin;
+    padding: 1.5vmin;
+    font-size: 4vmin;
+    border-radius: 3vmin 3vmin 0vmin 0vmin;
+    text-align: center;
+}
+.content button{
+    background-color: black;
+    padding: 2vmin;
+    width: 30vmin;
+    cursor: pointer;
+    color: #fff;
+    font-weight: bold;
+    font-size: 2.5vmin;
+    border-radius: 3vmin;
+    border: none;
+}
+.content button:active{
+    background-color: rgb(86, 84, 84);
+}
+#desc{
+    font-size: 2.5vmin;
+    color: purple;
+}
+.box{
+    top: 50vmin;
+    width: 60vmin;
+    height: 40vmin;
+    border-radius: 4vmin;
+    visibility: hidden;
+    background-color: black;
+    position: absolute;
+}
+.box label{
+    position: absolute;
+    left: 20vmin;
+    color: #fff;
+    margin-top: 14vmin;
+    font-size: 3vmin;
+}
+.box input{
+    position: absolute;
+    left: 15vmin;
+    margin-top: 14.8vmin;
+}
+#accept{
+    font-size: 2.5vmin;
+    padding: 0.5vmin;
+    background-color: black;
+    border: none;
+    font-weight: bold;
+    color: white;
+    position: absolute;
+    top: 34vmin;
+    left: 47vmin;
+    cursor: pointer;
+}
+#cancel{
+    font-size: 2.5vmin;
+    padding: 0.5vmin;
+    background-color: black;
+    border: none;
+    font-weight: bold;
+    color: white;
+    position: absolute;
+    top: 34vmin;
+    left: 32vmin;
+    cursor: pointer;
+}
+#accept:active,#cancel:active{
+    color: gray;
+}
+.box h1{
+    color: #fff;
+    position: absolute;
+    top: 3vmin;
+    left: 3vmin;
+    font-size: 4vmin;
+}
+#amoentry{
+    width: 35vmin;
+    border-radius: 2vmin;
+    font-weight:bold;
+    padding: 1vmin;
+    border: none;
+    height: 5vmin;
+    visibility: hidden;
+    outline: none;
+    font-size: 3vmin;
+}

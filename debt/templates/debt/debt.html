@@ -1,0 +1,39 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Debt Tracker</title>
+    <link href="{% static 'debt/css/debt.css' %}" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <ul>
+            <h1>Debt Tracker</h1>
+            <li><a href="/welcome/">Contacts</a></li>
+            <li><a href="/debt/" class="hyperactive">They owe me</a></li>
+            <li><a href="/debtto/">I owe</a></li>
+        </ul>
+        
+    </nav>
+    
+    <div class="debters">
+        {% for i in debt %}
+        <div class="debter" onclick="window.location.href='/debterowesme/debter-{{forloop.counter}}/'">
+            <img src="{% static 'debt/12.jpeg' %}" class="img">
+            <div class="detail">
+                <p id="name">{{i.name}}</p>
+                <p id="amount">{{i.currency}}{{i.amount}}</p>
+            </div>
+            <div class="other">
+                <p id="reason">{{i.reason|truncatechars:10}}</p>
+                <p id="date">{{i.date}}</p>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+    <button id="add" onclick="window.location.href='/add/'">+</button>
+    
+</body>
+</html>

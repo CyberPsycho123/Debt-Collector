@@ -1,0 +1,112 @@
+/* Reset default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body with cyan background */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #000; /* Cyan */
+  height: 100vh;
+}
+
+/* Navbar styles */
+.navbar {
+  background-color: cyan; /* Black */
+  color: #fff;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-logo {
+  font-size: 3.8vmin;
+  font-weight: bold;
+  color: black;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.nav-links li a:hover {
+  text-decoration: underline;
+}
+
+/* Centered welcome message */
+.welcome-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: calc(100vh - 60px); /* Full height minus navbar */
+  text-align: center;
+  color: white;
+}
+
+.welcome-container h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.welcome-container p {
+  font-size: 20px;
+}
+    .gradient-button {
+      padding: 12px 24px;
+      font-size: 16px;
+      font-weight: bold;
+      color: white;
+      background: linear-gradient(135deg, #00b4db, #0083b0); /* Cyan to deep blue */
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s ease, transform 0.1s ease;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .gradient-button:hover {
+      background: linear-gradient(135deg, #00d2ff, #3a7bd5); /* Brighter blue blend */
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    .gradient-button:active {
+      transform: scale(0.96);
+      box-shadow: 0 3px 5px rgba(0, 0, 0, 0.2);
+    }
+    #tit{
+  background-color: cyan;
+  font-size: 3.8vmin;
+  font-family: sans-serif;
+  font-weight: bold;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+#si{
+    background-color: black;
+    padding: 1vmin;
+    border: none;
+    font-family: sans-serif;
+    font-size: 2.2vmin;
+    color: cyan;
+    border-radius: 1vmin;
+    cursor: pointer;
+    font-weight: bold;
+    margin-right: 1vmin;
+}
+.blank{
+  height: 10vmin;
+  background-color: red;
+}
