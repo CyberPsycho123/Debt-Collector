@@ -4,14 +4,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Debt Tracker</title>
     <link href="{% static 'debt/css/log.css' %}" rel="stylesheet" >
 </head>
 <body style="background-color: cyan;">
     <nav>
         {% if user.is_authenticated %}
         <select id="tit">
-          <option>Welcome {{request.user}}</option>
+          <option>Welcome {{user.first_name}}</option>
           <option>Logout</option>
         </select>
         {% else %}
@@ -31,14 +31,14 @@
         {% csrf_token %}
         <h1>Login</h1>
         <br>
-        <label>Username</label>
+        <label>email</label>
         <br>
-        <input type="text" name="loganame" placeholder="Enter your username">
+        <input type="email" name="loganame" placeholder="Enter your username" required>
         <br>
         <br>
         <label>Password</label>
         <br>
-        <input type="text" name="logapass" placeholder="Enter your password">
+        <input type="text" name="logapass" placeholder="Enter your password" required>
         <br>
         <br>
         <br>

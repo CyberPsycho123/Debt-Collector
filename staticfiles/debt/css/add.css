@@ -1,0 +1,70 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+nav{
+    background-color: black;
+}
+nav ul h1{
+    font-size: 4vmin;
+    color: #fff;
+}
+nav ul{
+    display: flex;
+    padding: 2vmin;
+    align-items: center;
+    justify-content: center;
+}
+
+body{
+    background-color: cyan;
+}
+.body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+}
+form{
+    width: 50vmin;
+    padding: 3vmin;
+    background-color: black;
+    border-radius: 3vmin;
+}
+#amount,#name,#reason{
+    width: 95%;
+    height: 8%;
+    border-radius: 1vmin;
+    outline: none;
+    padding: 1vmin;
+    border: none;
+}
+#add_debt{
+    background-color: white;
+    font-weight: bold;
+    color: black;
+    padding: 1vmin;
+    text-align: center;
+    border-radius: 3vmin;
+    width: 30vmin;
+    cursor: pointer;
+}
+#add_debt:active{
+    background-color: rgb(226, 226, 226);
+}
+label{
+    color: #fff;
+    cursor: pointer;
+}
+.amocurrency{
+    display: flex;
+}
+#curr{
+    border: none;
+    outline: none;
+    border-radius: 0vmin 1vmin 1vmin 0vmin;
+}
+#amount{
+    border-radius: 1vmin 0vmin 0vmin 1vmin;
+}

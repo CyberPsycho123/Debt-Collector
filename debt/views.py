@@ -2,6 +2,9 @@ from django.shortcuts import render,redirect
 from .models import debts
 from django.contrib.auth.models import User
 from django.contrib.auth import authenticate, login, logout
+from django.views.decorators.csrf import csrf_exempt
+from django.http import JsonResponse
+import json
 
 def home(request):
     if request.user.is_authenticated:
@@ -71,7 +74,8 @@ def register(request):
         if pass1!=pass2:
             return redirect("/sign/")
     
-        myuser=User.objects.create_user(username,email,pass1)
+        myuser=User.objects.create_user(email,email,pass1)
+        myuser.first_name=username
         myuser.save()
     
 
@@ -122,9 +126,7 @@ def welcome(request):
     return render(request,"debt/index.html")
 
 
-from django.views.decorators.csrf import csrf_exempt
-from django.http import JsonResponse
-import json
+
 
 @csrf_exempt  
 def submit_payment(request):
